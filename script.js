@@ -45,7 +45,7 @@ togglePasswordButton.addEventListener("click", function() {
 
 console.log(openEyeIcon);
 
-//placeholder
+// placeholder
 
 // Placeholder
 
